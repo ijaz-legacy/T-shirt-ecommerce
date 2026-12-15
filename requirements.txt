@@ -1,0 +1,54 @@
+# avelio - Project Requirements
+# React + Vite + TypeScript (Frontend) | Express + TypeScript (Backend) | Supabase
+# ==================================================================================
+
+# SYSTEM REQUIREMENTS
+# -------------------
+# Node.js     : v18 or higher  (https://nodejs.org)
+# npm         : comes with Node.js
+
+# CLIENT DEPENDENCIES (client/package.json)
+# ------------------------------------------
+# react                    ^18.3.1   - React library
+# react-dom                ^18.3.1   - React DOM
+# react-router-dom         ^6.28.0   - Routing
+# three                    ^0.187.0  - 3D (Three.js)
+# @supabase/supabase-js    ^2.45.4   - Supabase client
+# lucide-react             ^0.468.0  - Icons
+# vite                     ^6.0.3    - Build tool
+# typescript               ^5.7.2    - TypeScript
+
+# SERVER DEPENDENCIES (server/package.json)
+# ------------------------------------------
+# express                  ^4.21.2   - Web framework
+# @supabase/supabase-js    ^2.45.4   - Supabase server client
+# dotenv                   ^16.4.7   - Environment variables
+# cors                     ^2.8.5    - CORS middleware
+# helmet                   ^8.0.0    - Security headers
+# morgan                   ^1.10.0   - HTTP logging
+# multer                   ^2.5.0    - File uploads
+# zod                      ^3.24.1   - Schema validation
+# tsx                      ^4.19.2   - TypeScript runner
+
+# ENVIRONMENT SETUP
+# ------------------
+# 1. client/.env  — copy from client/.env.example:
+#    VITE_SUPABASE_URL=https://your-project.supabase.co
+#    VITE_SUPABASE_ANON_KEY=your_anon_key
+#
+# 2. server/.env  — copy from server/.env.example:
+#    SUPABASE_URL=https://your-project.supabase.co
+#    SUPABASE_ANON_KEY=your_anon_key
+#    SUPABASE_SERVICE_ROLE_KEY=your_service_role_key
+#    PORT=4000
+#    CORS_ORIGINS=http://localhost:5173
+#    OWNER_EMAILS=theijazlegacy@gmail.com
+#
+# Get keys from: Supabase Dashboard → Project Settings → API
+
+# AVAILABLE SCRIPTS (run from root folder)
+# -----------------------------------------
+# npm run dev       - Start both frontend (port 5173) and backend (port 4000)
+# npm run dev:web   - Start frontend only
+# npm run dev:api   - Start backend only
+# npm run build     - Build frontend for production
